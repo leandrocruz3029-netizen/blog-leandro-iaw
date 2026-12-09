@@ -12,4 +12,3 @@ Soy Leandro Cruz Nina, estudiante de ASIR. En este blog recojo mi investigación
 {% endfor %}
 </div>
 
-Este sitio se ha preparado con Jekyll para su publicación en GitHub Pages.
