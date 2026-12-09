@@ -1,0 +1,8 @@
+title: Blog de IAW
+description: Implantación de Aplicaciones Web
+author: Leandro Cruz Nina
+lang: es
+baseurl: /blog-leandro-iaw
+markdown: kramdown
+exclude:
+  - README.md

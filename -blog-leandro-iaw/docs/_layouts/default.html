@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header><div class="bar">
+    <a class="brand" href="{{ '/' | relative_url }}">Blog de IAW</a>
+    <nav aria-label="Navegación principal">
+      <a href="{{ '/' | relative_url }}">Inicio</a>
+      <a href="{{ '/cms.html' | relative_url }}">CMS</a>
+      <a href="{{ '/ssg.html' | relative_url }}">SSG</a>
+      <a href="{{ '/about.html' | relative_url }}">Sobre mí</a>
+    </nav>
+  </div></header>
+  <main>
+    <p class="eyebrow">ASIR · Implantación de Aplicaciones Web</p>
+    <h1>{{ page.title | escape }}</h1>
+    {{ content }}
+  </main>
+  <footer>Leandro Cruz Nina · Proyecto individual de IAW · Fase 1</footer>
+</body>
+</html>
